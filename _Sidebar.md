@@ -1,3 +1,4 @@
-* Compatibility List
-    * [Borderlands 1](https://github.com/lucasassislar/nucleuscoop/wiki/Borderlands)
+* [Compatibility FAQ](https://github.com/lucasassislar/nucleuscoop/wiki/Compatibility-FAQ)
+    * [Borderlands](https://github.com/lucasassislar/nucleuscoop/wiki/Borderlands)
     * [Borderlands 2](https://github.com/lucasassislar/nucleuscoop/wiki/Borderlands-2)
+    * [Borderlands The Pre Sequel](https://github.com/lucasassislar/nucleuscoop/wiki/Borderlands-The-Pre-Sequel)
