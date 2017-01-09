@@ -1,5 +1,6 @@
 # Compatibility List
 As of Alpha 7 (unreleased)
+*This is a temporary list, as this page editor is absolute shit imho.
 
 ## FAQ
 
