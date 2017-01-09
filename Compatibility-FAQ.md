@@ -1,6 +1,5 @@
 # Compatibility List
 As of Alpha 7 (unreleased)
-*This is a temporary list, as this page editor is absolute shit imho.
 
 ## FAQ
 
@@ -19,39 +18,3 @@ Static: The game will maintain the resolution set in the configurations, stretch
 **Keyboard + Mouse**
 
 Right now that's a no-no for pretty much all games. I broke kb+m support to make Borderlands 1 and am going to fix it back soon.
-
-
-
-![Borderlands](https://upload.wikimedia.org/wikipedia/en/0/01/Borderlandscover.jpg)
-**Borderlands** 
-
-Multiplayer: 4 Players
-Max Instances: 4
-Resolution: Dynamic
-SmartSteamEmu: Yes
-Notes: Borderlands 1 support is inconsistent at best.
-
-![Borderlands 2](https://upload.wikimedia.org/wikipedia/en/7/77/Borderlands2boxart3.jpg)
-**Borderlands 2**
-
-Multiplayer: 4 Players
-Max Instances: 4
-SmartSteamEmu: No
-Resolution: Dynamic
-
-![Borderlands The Pre Sequel](https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Borderlands_The_Pre-Sequel_box_art.jpg/250px-Borderlands_The_Pre-Sequel_box_art.jpg)
-**Borderlands: The Pre Sequel**
-
-Multiplayer: 4 Players
-Max Instances: 4
-SmartSteamEmu: No
-Resolution: Dynamic
-
-![Saints Row 3](https://upload.wikimedia.org/wikipedia/en/9/98/Saints_Row_The_Third_box_art.jpg)
-**Saints Row 3**
-
-Multiplayer: No
-Max Instances: 4
-SmartSteamEmu: Yes
-Resolution: Static
-Notes: I can't for the life of me make 1 instance of the game find another on LAN/Online using SmartSteamEmu. If you want to play 4 independent instance you can.
