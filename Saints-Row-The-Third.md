@@ -1,6 +1,6 @@
 ![Saints Row 3](https://upload.wikimedia.org/wikipedia/en/9/98/Saints_Row_The_Third_box_art.jpg)
 
-## Saints Row 3
+## Saints Row - The Third
 
 **Multiplayer:** No
 
