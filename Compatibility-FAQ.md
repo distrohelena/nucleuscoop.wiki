@@ -18,4 +18,6 @@ TL;DR: I do not endorse piracy, but SmartSteamEmu is basically a crack I use on 
 
 ### Keyboard + Mouse
 
-Right now that's a no-no for pretty much all games. I broke kb+m support to make Borderlands 1 and am going to fix it back soon.
+**No Support:** The game doesn't support keyboard + mouse play
+**No Implementation:** The game supports keyboard + mouse play, but the application has no support for it.
+**Supported:** 
