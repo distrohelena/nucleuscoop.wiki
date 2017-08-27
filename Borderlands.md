@@ -10,4 +10,9 @@
 
 **SmartSteamEmu:** Yes
 
-**Notes:** Borderlands 1 support is inconsistent at best. I'm working on making it work 100% but we're not there yet.
+
+## Testing
+
+| Revision |  OS Version  |    CPU    |  Result  |   Tester  |
+| ------------ | ------------- | ------------- | ------------- | ----------- |
+| Alpha 8  | Windwos 10 Creators Update | Core i7 7700HQ | Working 100%. Needs to click on one of the screens to type the LAN room name the first time you launch the game, apart from that everything works great. | lucasassislar |
