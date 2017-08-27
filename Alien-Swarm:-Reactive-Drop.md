@@ -10,4 +10,8 @@
 
 **SmartSteamEmu:** No
 
-**Notes:** Full support for 4 players on Alpha 8.
+## Testing
+
+| Revision |  OS Version  |    CPU    |  Result  |   Tester  |
+| ------------ | ------------- | ------------- | ------------- | ----------- |
+| Alpha 8  | Windwos 10 Creators Update | Core i7 7700HQ | Working 100%. Needs to click with mouse cursor on first window to start game. | lucasassislar |
