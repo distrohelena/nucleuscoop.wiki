@@ -11,3 +11,9 @@
 **SmartSteamEmu:** No
 
 **Notes:** Full support for 4 players on Alpha 7. Theorically you could open 8, even 16 instances, but we have no way of connecting that many gamepads (at least right now).
+
+## Testing
+
+| Revision |  OS Version  |    CPU    |  Result  |   Tester  |
+| ------------ | ------------- | ------------- | ------------- | ----------- |
+| Alpha 8  | Windwos 10 Creators Update | Core i7 7700HQ | Support is broken in Alpha 8. | lucasassislar |
