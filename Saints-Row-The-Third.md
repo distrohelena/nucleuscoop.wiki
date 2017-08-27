@@ -10,4 +10,8 @@
 
 **SmartSteamEmu:** Yes
 
-**Notes:** I can't for the life of me make 1 instance of the game find another on LAN/Online using SmartSteamEmu. If you want to play 4 independent instances you can.
+## Testing
+
+| Revision |  OS Version  |    CPU    |  Result  |   Tester  |
+| ------------ | ------------- | ------------- | ------------- | ----------- |
+| Alpha 8  | Windwos 10 Creators Update | Core i7 7700HQ | I can't for the life of me make 1 instance of the game find another on LAN/Online using SmartSteamEmu. If you want to play 4 independent instances you can. | lucasassislar |
