@@ -3,8 +3,11 @@
 ## Aliens: Colonial Marines
 
 **Multiplayer:** 4 Players
+
 **Max Instances:** 4
+
 **Resolution:** Dynamic
+
 **SmartSteamEmu:** No
 
 ## Testing
