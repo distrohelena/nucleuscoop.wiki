@@ -9,3 +9,9 @@
 **Resolution:** Dynamic
 
 **SmartSteamEmu:** No
+
+## Testing
+
+| Revision |  OS Version  |    CPU    |  Result  |   Tester  |
+| ------------ | ------------- | ------------- | ------------- | ----------- |
+| Alpha 8  | Windwos 10 Creators Update | Core i7 7700HQ | Working 100%. | lucasassislar |
